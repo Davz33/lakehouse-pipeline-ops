@@ -2,7 +2,10 @@ AGENTS.md
 PLAN.md
 CLAUDE.md
 docs/jd-mapping.md
-***REMOVED***__pycache__/
+cloudflare/node_modules/
+cloudflare/.wrangler/
+cloudflare/dist/
+__pycache__/
 .venv/
 .venv
 .demo-output/
@@ -15,3 +18,4 @@ rattle/lakehouse_loop/lakehouse_loop
 rattle/lakehouse_loop/lakehouse_loop.dSYM/
 fixtures/bench/data/
 .cache/
+.wrangler/

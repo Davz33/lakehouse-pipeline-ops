@@ -8,7 +8,7 @@ This is a local table layout on disk. It is not a vendor lakehouse product.
 
 ![Live Shiny ingest console with reactive hub charts and a filtered table](docs/screenshots/workbench.png)
 
-Live demo: <https://sacred-hospitality-that-trustees.trycloudflare.com> — hosted Shiny ingest console (Cloudflare Quick Tunnel; live while the local demo runs).
+Live demo: <https://lakehouse-pipeline-ops-workbench.telezueri.workers.dev> — Cloudflare-hosted Shiny ingest console (Cloudflare Containers; wakes on the first request after idle).
 
 ## Data
 
@@ -91,3 +91,15 @@ Faster host engine on that run: C++.
 See `cpp/README.md` and `rattle/README.md`.
 
 Source: US Department of Transportation, Bureau of Transportation Statistics. No customer data.
+
+## Cloudflare Containers
+
+The hosted workbench runs on Cloudflare Containers (one `basic` instance, sleeps after 10 minutes idle). To redeploy from the repo root:
+
+```bash
+cd cloudflare
+npm install
+npx wrangler deploy
+```
+
+`wrangler.jsonc` builds the image from the repo root with `.dockerignore`, pins the public host in `src/index.ts`, and proxies WebSockets to Shiny.
