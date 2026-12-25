@@ -19,3 +19,7 @@ rattle/lakehouse_loop/lakehouse_loop.dSYM/
 fixtures/bench/data/
 .cache/
 .wrangler/
+cloudflare/terraform/.terraform/
+cloudflare/terraform/*.tfstate
+cloudflare/terraform/*.tfstate.*
+cloudflare/terraform/bundle/
