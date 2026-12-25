@@ -1,0 +1,4 @@
+shipment_id,hub,status,delay_hours,event_date
+AA1008-DFWATL-0918,ATL,delayed,1,2026-09-18
+AA1011-MSPORD-0918,ORD,delivered,0,2026-09-18
+BAD-LATE,DFW,delayed,3,not-a-date

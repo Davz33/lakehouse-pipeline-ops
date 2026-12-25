@@ -1,0 +1,23 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Install
+        run: pip install -e ".[dev]"
+      - name: C++ loop
+        run: make -C cpp
+      - name: rustc for Rattle host tests
+        run: rustc --version
+      - name: Tests
+        run: pytest

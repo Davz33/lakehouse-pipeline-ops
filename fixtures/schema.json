@@ -1,0 +1,7 @@
+{
+  "table": "shipments",
+  "columns": ["shipment_id", "hub", "status", "delay_hours", "event_date"],
+  "required": ["shipment_id", "hub", "status", "delay_hours", "event_date"],
+  "partition_by": ["event_date", "hub"],
+  "status_values": ["in_transit", "delayed", "delivered"]
+}

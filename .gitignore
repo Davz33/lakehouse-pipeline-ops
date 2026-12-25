@@ -1,0 +1,17 @@
+AGENTS.md
+PLAN.md
+CLAUDE.md
+docs/jd-mapping.md
+***REMOVED***__pycache__/
+.venv/
+.venv
+.demo-output/
+.pytest_cache/
+*.pyc
+*.egg-info/
+.DS_Store
+cpp/build/
+rattle/lakehouse_loop/lakehouse_loop
+rattle/lakehouse_loop/lakehouse_loop.dSYM/
+fixtures/bench/data/
+.cache/
